@@ -4,11 +4,11 @@
 
 Echipa
 * Project Manager
-* Chiroiu Marius 
+* Chiroiu Marius ||
 Development
 * Backend
-* * Capatina Andreea
-** Nutescu Ciprian 
+** Capatina Andreea //
+** Nutescu Ciprian   
 ** Bogdan Popa
 * Frontend: 
 ** Alina Apostol
