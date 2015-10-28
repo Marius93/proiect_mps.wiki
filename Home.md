@@ -3,7 +3,8 @@
 În “Caruselul literelor” există 9 “zaruri” cu câte 6 fețe, pe fiecare față este o literă. Jocul are astfel 9x6 = 54 de fețe (adică 54 de litere). Literele sunt distribuite proporțional cu apariția lor în cuvintele unei limbi date; în cazul limbii române, litera A apare mai des, litere precum X, Z, H, J apar o singură dată. Litere precum K, Q, W, Y nu apar întrucât sunt foarte puține cuvinte care le conțin. 
 
 Echipa
-* Project Manager  
+
+Project Manager  
 * Chiroiu Marius  
 Development  
 * Backend  
