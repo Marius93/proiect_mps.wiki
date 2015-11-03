@@ -1,27 +1,57 @@
+###### Scopul documentului (Document purpose)
+      
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Scopul acestui document este de a oferi o descriere completa a designului aplicatiei, astfel incat 
+dezvoltatorii software sa poata intelege si construi produsul in concordanta cu asteptarile arhitectului.
+###### Obiective (Objectives)
+       
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Realizarea unui joc single/multi player. 
+###### Conținutul documentului (Document overview)
+      
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Informatii asupra arhitecturii proiectului.
+###### Modelul datelor (Data Design)
+       
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Structuri de date globale (Global Data Structure)<br> 
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Structuri de date de legătură (Linking Data Structure) <br> 
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Structuri de date temporare (Temporary data structure) <br>
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formatul fișierelor utilizate (File Formats) <br> 
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      .java .js .css .html .txt
+###### Modelul arhitectural și modelul componentelor (Architectural and component-level design)
+       
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Arhitectura sistemului (System Architecture) <br>
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Șabloane arhitecturale folosite (Architectural Patterns)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pentru acest proiect vom utiliza modelul arhitectural client-server.<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Modelul client-server este o arhitectura de tip aplicatie distribuita, care partajeaza procesarea intre furnizorii de servicii (serverele) si elementele care solicita servicii (clientii).
+            
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Diagrama de arhitectură (Architecture Diagram)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Descrierea componentelor (Component Description)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Restricțiile de implementare (Implementation Requirements)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aceasta aplicatie este o aplicatie de tip desktop, neputand fi accesata de pe platforme mobile.
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Interacțiunea dintre componente (Component Interaction)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Serverul asigura gestiunea utilizatorilor si conexiunea dintre ei, iar componenta de tip client solicita 
+        serverului informatii prin intermediul request-urilor.
+
+######Modelul interfeței cu utilizatorul (User Interface Design)
+
+######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Succesiunea interfețelor (Flowchart)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
+######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ferestrele aplicației (Screen Images)
 
 
-    Scopul documentului (Document purpose)
-    Obiective (Objectives)
-    Conținutul documentului (Document overview)
-    Modelul datelor (Data Design)
-        Structuri de date globale (Global Data Structure)
-        Structuri de date de legătură (Linking Data Structure)
-        Structuri de date temporare (Temporary data structure)
-        Formatul fișierelor utilizate (File Formats)
-        Descrierea bazei de date (Database description)
-            Diagrama schemei bazei de date (Database Structure Diagram)
-            Descrierea tabelelor (Tables Description)
-    Modelul arhitectural și modelul componentelor (Architectural and component-level design)
-        Arhitectura sistemului (System Architecture)
-            Șabloane arhitecturale folosite (Architectural Patterns)
-            Diagrama de arhitectură (Architecture Diagram)
-        Descrierea componentelor (Component Description)
-        Restricțiile de implementare (Implementation Requirements)
-        Interacțiunea dintre componente (Component Interaction)
-    Modelul interfeței cu utilizatorul (User Interface Design)
-        Succesiunea interfețelor (Flowchart)
-        Ferestrele aplicației (Screen Images)
-    Elemente de testare (Testing Issues)
-        Componente critice (Critical components)
-        Alternative (Alternatives)
+###### Elemente de testare (Testing Issues)
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Componente critice (Critical components)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este necesare testarea individuala a fiecarei componente (client si server), precum si interactiunea dintre aceastea. Totodata trebuie testata si interfata grafica. 
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alternative (Alternatives)
+          
+
+
 
