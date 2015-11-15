@@ -24,8 +24,8 @@ dezvoltatorii software sa poata intelege si construi produsul in concordanta cu 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Modelul client-server este o arhitectura de tip aplicatie distribuita, care partajeaza procesarea intre furnizorii de servicii (serverele) si elementele care solicita servicii (clientii).
             
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Diagrama de arhitectură (Architecture Diagram)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![diagrama_uml](https://github.com/Marius93/proiect_mps/blob/master/docs/Proiect_MPS.png)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Descrierea componentelor (Component Description)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
