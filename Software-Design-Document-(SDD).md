@@ -27,8 +27,11 @@ dezvoltatorii software sa poata intelege si construi produsul in concordanta cu 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![diagrama_uml](https://github.com/Marius93/proiect_mps/blob/master/docs/Proiect_MPS.png)
 
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Descrierea componentelor (Component Description)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Clientul este reprezentat printr-o interfata web in care utilizatorul isi introduce datele. Acestea sunt trimise la server prin request-uri http de tipul POST/GET.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Server-ul are rolul de a valida autentificarea utilizatorilor, de a genera random zarurile precum si de a calcula scorul pe baza cuvintelor introduse de utilizator.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Persistenta datelor este facuta la momentul actual pe baza CSV-urilor,trecandu-se mai apoi la folosirea MongoDb.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
+
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Restricțiile de implementare (Implementation Requirements)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aceasta aplicatie este o aplicatie de tip desktop, neputand fi accesata de pe platforme mobile.
