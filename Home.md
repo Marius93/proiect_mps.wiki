@@ -9,7 +9,6 @@
 
 ##### Development  
 ###### Backend  
-* Capatina Andreea  
 * Nutescu Ciprian  
 * Bogdan Popa 
  
@@ -18,3 +17,6 @@
  
 ###### Testing
 * Ene Cezar
+
+##### Documentation:
+* Capatina Andreea  
