@@ -43,8 +43,9 @@ dezvoltatorii software sa poata intelege si construi produsul in concordanta cu 
 ######Modelul interfeței cu utilizatorul (User Interface Design)
 
 ######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Succesiunea interfețelor (Flowchart)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Primul contact pe care utilizatorul il are cu aplicatia este prin intermediul interfetei de logare. Aici acesta isi introduce credentialele, care vor fi transmise care server. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urmatorul pas este cel in care jucatorul isi alege modul de joc: single/multi player, dupa care apare fereastra de joc. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
 ######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ferestrele aplicației (Screen Images)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![login](https://github.com/Marius93/proiect_mps/blob/master/docs/login.jpg) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![singlePlayer](https://github.com/Marius93/proiect_mps/blob/master/docs/singlePlayer.jpg)
