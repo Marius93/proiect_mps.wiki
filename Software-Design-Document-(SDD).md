@@ -47,8 +47,11 @@ dezvoltatorii software sa poata intelege si construi produsul in concordanta cu 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urmatorul pas este cel in care jucatorul isi alege modul de joc: single/multi player, dupa care apare fereastra de joc. 
 
 ######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ferestrele aplicației (Screen Images)
+####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Old version
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![login](https://github.com/Marius93/proiect_mps/blob/master/docs/login.jpg) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![singlePlayer](https://github.com/Marius93/proiect_mps/blob/master/docs/singlePlayer.jpg)
+
+####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Old version
 
 ###### Elemente de testare (Testing Issues)
 
