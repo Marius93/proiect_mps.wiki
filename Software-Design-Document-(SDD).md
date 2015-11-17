@@ -53,7 +53,7 @@ dezvoltatorii software sa poata intelege si construi produsul in concordanta cu 
 
 #####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;New version
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![new_login](https://cloud.githubusercontent.com/assets/8852386/11228484/7d16c358-8d95-11e5-88ba-de8e29a47fc0.jpg) <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![new_start_game](https://cloud.githubusercontent.com/assets/8852386/11228575/35a2b134-8d96-11e5-957c-2388db81242d.jpg) <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![new_start_game](https://cloud.githubusercontent.com/assets/8852386/11228725/6693237c-8d97-11e5-9d66-50334240cd1f.jpg) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![new_end_game](https://cloud.githubusercontent.com/assets/8852386/11228590/5a76e0d4-8d96-11e5-8906-4e0889911817.jpg)
 ###### Elemente de testare (Testing Issues)
 
