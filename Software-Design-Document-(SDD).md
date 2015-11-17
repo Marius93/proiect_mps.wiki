@@ -47,12 +47,14 @@ dezvoltatorii software sa poata intelege si construi produsul in concordanta cu 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Urmatorul pas este cel in care jucatorul isi alege modul de joc: single/multi player, dupa care apare fereastra de joc. 
 
 ######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ferestrele aplicației (Screen Images)
-####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Old version
+#####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Old version
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![login](https://github.com/Marius93/proiect_mps/blob/master/docs/login.jpg) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![singlePlayer](https://github.com/Marius93/proiect_mps/blob/master/docs/singlePlayer.jpg)
 
-####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Old version
-
+#####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;New version
+(https://cloud.githubusercontent.com/assets/8852386/11228484/7d16c358-8d95-11e5-88ba-de8e29a47fc0.jpg) <br>
+(https://cloud.githubusercontent.com/assets/8852386/11228575/35a2b134-8d96-11e5-957c-2388db81242d.jpg) <br>
+(https://cloud.githubusercontent.com/assets/8852386/11228590/5a76e0d4-8d96-11e5-8906-4e0889911817.jpg)
 ###### Elemente de testare (Testing Issues)
 
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Componente critice (Critical components)
@@ -60,6 +62,5 @@ dezvoltatorii software sa poata intelege si construi produsul in concordanta cu 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este necesare testarea individuala a fiecarei componente (client si server), precum si interactiunea dintre aceastea. Totodata trebuie testata si interfata grafica. 
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alternative (Alternatives)
           
-
 
 
