@@ -7,6 +7,9 @@
 ##### Project Manager  
 * Chiroiu Marius
 
+##### Architect
+* Popa Bogdan
+
 ##### Development  
 ###### Backend  
 * Nutescu Ciprian   
@@ -20,5 +23,3 @@
 ##### Documentation:
 * Capatina Andreea  
 
-##### Architect
-* Popa Bogdan
