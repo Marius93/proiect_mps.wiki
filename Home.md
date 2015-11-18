@@ -17,7 +17,7 @@
 ###### Frontend:  
 * Alina Apostol 
  
-###### Testing
+##### Testing
 * Ene Cezar
 
 ##### Documentation:
