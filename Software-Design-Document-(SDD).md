@@ -60,7 +60,7 @@ dezvoltatorii software sa poata intelege si construi produsul in concordanta cu 
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Componente critice (Critical components)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este necesare testarea individuala a fiecarei componente (client si server), precum si interactiunea dintre aceastea. Totodata trebuie testata si interfata grafica. 
-###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alternative (Alternatives)
+
           
 
 
