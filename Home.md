@@ -9,8 +9,7 @@
 
 ##### Development  
 ###### Backend  
-* Nutescu Ciprian  
-* Bogdan Popa 
+* Nutescu Ciprian   
  
 ###### Frontend:  
 * Alina Apostol 
@@ -20,3 +19,6 @@
 
 ##### Documentation:
 * Capatina Andreea  
+
+##### Architect
+* Popa Bogdan
